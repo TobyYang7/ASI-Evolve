@@ -2,3 +2,9 @@
 *.env
 .evolve_runs/
 .test_tmp/
+.venv/
+experiments/*/cognition_data/
+experiments/*/database_data/
+experiments/*/logs/
+experiments/*/steps/
+experiments/*/pipeline_state.json

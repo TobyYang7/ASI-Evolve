@@ -29,7 +29,7 @@ logging:
   level: "INFO"
   console: true
   wandb:
-    enabled: true
+    enabled: false
     offline: true
     project: "evolve"
     entity: "hz-czar-sjtu"

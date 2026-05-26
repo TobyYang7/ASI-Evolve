@@ -1,0 +1,6 @@
+# Optional dependencies for higher-fidelity semantic retrieval and experiment tracking.
+# The repository now falls back to lightweight local implementations when these
+# packages are absent, which keeps CI and smoke tests fast and offline-friendly.
+faiss-cpu>=1.7.0
+sentence-transformers>=2.2.0
+wandb>=0.15.0

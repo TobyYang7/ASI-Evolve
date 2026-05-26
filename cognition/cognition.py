@@ -39,10 +39,15 @@ class Cognition:
 
         self.items: Dict[str, CognitionItem] = {}
 
-        self.embedding = EmbeddingService(model_name=embedding_model)
+        self.embedding = EmbeddingService(
+            model_name=embedding_model,
+            dimension=embedding_dim,
+        )
+        if self.embedding.backend == "hash":
+            self.score_threshold = min(self.score_threshold, 0.0)
 
         self.faiss = FAISSIndex(
-            dimension=embedding_dim,
+            dimension=self.embedding.get_dimension(),
             index_type=faiss_index_type,
             storage_path=self.storage_dir / "faiss",
         )

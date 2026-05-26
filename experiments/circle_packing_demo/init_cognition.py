@@ -5,8 +5,8 @@ Initialize Cognition knowledge base for Circle Packing.
 import sys
 from pathlib import Path
 
-# Add project root to path
-project_root = Path(__file__).parent.parent.parent.parent
+# Add repository root to path
+project_root = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(project_root))
 
 from Evolve.cognition.cognition import Cognition
